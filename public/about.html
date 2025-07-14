@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - ClientApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>ClientApp</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/">Accueil</a></li>
+                <li><a href="/clients">Clients</a></li>
+                <li><a href="/about" class="active">À propos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>À propos de ClientApp</h2>
+            
+            <div class="about-content">
+                <section class="about-section">
+                    <h3>🎯 Notre mission</h3>
+                    <p>ClientApp est une application web simple et efficace conçue pour aider les petites entreprises à gérer leurs clients de manière optimale. Notre objectif est de fournir une solution accessible et intuitive pour la gestion des données clients.</p>
+                </section>
+
+                <section class="about-section">
+                    <h3>⚡ Fonctionnalités</h3>
+                    <ul>
+                        <li><strong>Gestion complète des clients</strong> : Ajout, modification, suppression et consultation</li>
+                        <li><strong>API REST</strong> : Accès programmatique aux données via une API JSON</li>
+                        <li><strong>Interface intuitive</strong> : Pages web responsive et faciles à utiliser</li>
+                        <li><strong>Base de données PostgreSQL</strong> : Stockage sécurisé et fiable des données</li>
+                        <li><strong>Validation des données</strong> : Contrôles automatiques pour assurer la qualité des informations</li>
+                    </ul>
+                </section>
+
+                <section class="about-section">
+                    <h3>🛠️ Technologies utilisées</h3>
+                    <div class="tech-stack">
+                        <div class="tech-item">
+                            <h4>Backend</h4>
+                            <ul>
+                                <li>Node.js</li>
+                                <li>Express.js</li>
+                                <li>PostgreSQL</li>
+                            </ul>
+                        </div>
+                        <div class="tech-item">
+                            <h4>Frontend</h4>
+                            <ul>
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>JavaScript ES6+</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="about-section">
+                    <h3>📊 API Endpoints</h3>
+                    <div class="api-docs">
+                        <div class="endpoint">
+                            <code>GET /api/clients</code>
+                            <p>Récupère la liste de tous les clients</p>
+                        </div>
+                        <div class="endpoint">
+                            <code>GET /api/clients/:id</code>
+                            <p>Récupère un client spécifique par son ID</p>
+                        </div>
+                        <div class="endpoint">
+                            <code>POST /api/clients</code>
+                            <p>Ajoute un nouveau client</p>
+                        </div>
+                        <div class="endpoint">
+                            <code>PUT /api/clients/:id</code>
+                            <p>Met à jour un client existant</p>
+                        </div>
+                        <div class="endpoint">
+                            <code>DELETE /api/clients/:id</code>
+                            <p>Supprime un client</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="about-section">
+                    <h3>🔧 Configuration</h3>
+                    <p>L'application utilise PostgreSQL comme base de données. La structure des clients comprend :</p>
+                    <ul>
+                        <li><strong>id</strong> : Identifiant unique (généré automatiquement)</li>
+                        <li><strong>name</strong> : Nom du client (obligatoire)</li>
+                        <li><strong>email</strong> : Adresse email (obligatoire et unique)</li>
+                        <li><strong>phone</strong> : Numéro de téléphone (optionnel)</li>
+                        <li><strong>created_at</strong> : Date de création (automatique)</li>
+                    </ul>
+                </section>
+
+                <section class="about-section">
+                    <h3>📞 Contact</h3>
+                    <p>Pour toute question ou suggestion concernant ClientApp, n'hésitez pas à nous contacter.</p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 ClientApp. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
